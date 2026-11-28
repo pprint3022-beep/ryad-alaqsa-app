@@ -158,7 +158,8 @@ function demoPayload(db: DemoDb): AnyRecord {
     teachers: users.filter((user) => (user as DemoUser).role === 'teacher').length,
     attendanceRate: 92,
     withGaps: 0,
-    warnings: { total: list(db, 'alerts').length, warnings: list(db, 'alerts') },
+    warnings: list(db, 'alerts'),
+    warningSummary: { total: list(db, 'alerts').length, warnings: list(db, 'alerts') },
     experiments: { experiments: [] },
     overview: { studentsPresent: students.length, teachers: users.length, attendanceRate: 92, withGaps: 0 },
     summary: { todayMinutes: 45, streakDays: 6 },
@@ -228,6 +229,13 @@ export async function staticDemoAdapter(
     // Demo writes are accepted in-session but not persisted to the snapshot.
     const body = bodyOf(config.data)
     return respond(config, { ok: true, ...body })
+  }
+
+  // Endpoints whose consumers expect `{ total, warnings: [...] }` must not
+  // receive the generic payload (its `warnings` key is a different shape).
+  if (url.includes('/ml/early-warning') || url.includes('/intervention-plans/warnings')) {
+    const alerts = list(db, 'alerts')
+    return respond(config, { total: alerts.length, warnings: alerts })
   }
 
   return respond(config, demoPayload(db))

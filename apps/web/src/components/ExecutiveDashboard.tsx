@@ -435,7 +435,16 @@ export default function ExecutiveDashboard({ data, loading, error, locale }: Pro
   const feedbackCards = impact?.impact?.feedbackCards
   const planSummary = interventionPlans?.summary
   const riskCounts = { high: 0, medium: 0, low: 0 }
-  for (const warning of warnings?.warnings ?? []) {
+  // Accept both the API shape `{ warnings: [...] }` and a bare array so a
+  // malformed demo payload can never crash the whole dashboard.
+  const warningRows: Array<{ risk?: string; level?: string; urgency?: string }> = Array.isArray(
+    warnings?.warnings,
+  )
+    ? warnings.warnings
+    : Array.isArray(warnings)
+      ? warnings
+      : []
+  for (const warning of warningRows) {
     const risk = String(warning.risk ?? warning.level ?? '').toLowerCase()
     if (risk.includes('high') || risk.includes('مرتفع') || risk === 'h') riskCounts.high += 1
     else if (risk.includes('med') || risk.includes('متوسط') || risk === 'm') riskCounts.medium += 1
