@@ -8408,6 +8408,345 @@
   ],
   "auditLogs": [
     {
+      "id": "log_1795113898444_5vbl",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "finance",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.444Z"
+    },
+    {
+      "id": "log_1795113898470_jtkn",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "overview",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.470Z"
+    },
+    {
+      "id": "log_1795113898491_3n7j",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "performance",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.491Z"
+    },
+    {
+      "id": "log_1795113898511_dqdp",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "learning_analytics",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.511Z"
+    },
+    {
+      "id": "log_1795113898541_8zab",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "impact_report",
+      "entityId": "global",
+      "details": {
+        "period": "الفصل 1 — 2025-2026"
+      },
+      "at": "2026-11-19T18:44:58.541Z"
+    },
+    {
+      "id": "log_1795113898569_z5ja",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "anonymized_analytics",
+      "entityId": "global",
+      "details": {
+        "level": "all"
+      },
+      "at": "2026-11-19T18:44:58.569Z"
+    },
+    {
+      "id": "log_1795113898622_08sd",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "strategy",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.622Z"
+    },
+    {
+      "id": "log_1795113898642_748y",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "finance",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:44:58.642Z"
+    },
+    {
+      "id": "log_1795113982820_4bno",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "feedback_cards",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:46:22.820Z"
+    },
+    {
+      "id": "log_1795114022334_k3jm",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "performance",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:47:02.334Z"
+    },
+    {
+      "id": "log_1795114022354_aqt7",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "ml_early_warning",
+      "entityId": "global",
+      "details": {
+        "count": 11
+      },
+      "at": "2026-11-19T18:47:02.354Z"
+    },
+    {
+      "id": "log_1795114022408_0ckx",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "feedback_cards",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:47:02.408Z"
+    },
+    {
+      "id": "log_1795114022428_z78l",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "overview",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:47:02.428Z"
+    },
+    {
+      "id": "log_1795114022453_hswe",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "smart_assistant",
+      "entityId": "global",
+      "details": {
+        "sections": [
+          "agents",
+          "evidence",
+          "cases",
+          "feedback_cards",
+          "library",
+          "drafts"
+        ]
+      },
+      "at": "2026-11-19T18:47:02.453Z"
+    },
+    {
+      "id": "log_1795114022476_53nu",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "performance",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:47:02.476Z"
+    },
+    {
+      "id": "log_1795114022495_asun",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "ml_early_warning",
+      "entityId": "global",
+      "details": {
+        "count": 11
+      },
+      "at": "2026-11-19T18:47:02.495Z"
+    },
+    {
+      "id": "log_1795114022563_b5j5",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "feedback_cards",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:47:02.563Z"
+    },
+    {
+      "id": "log_1795114022583_ctaw",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "overview",
+      "entityId": "global",
+      "details": {},
+      "at": "2026-11-19T18:47:02.583Z"
+    },
+    {
+      "id": "log_1795114022603_4mnv",
+      "actorId": "u_dir",
+      "role": "director",
+      "action": "read",
+      "entityType": "smart_assistant",
+      "entityId": "global",
+      "details": {
+        "sections": [
+          "agents",
+          "evidence",
+          "cases",
+          "feedback_cards",
+          "library",
+          "drafts"
+        ]
+      },
+      "at": "2026-11-19T18:47:02.603Z"
+    },
+    {
+      "id": "log_1795114675644_dpyi",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "login",
+      "entityType": "session",
+      "entityId": "u_p1",
+      "details": {
+        "portal": "private",
+        "hardened": true
+      },
+      "at": "2026-11-19T18:57:55.644Z"
+    },
+    {
+      "id": "log_1795114675824_j1yu",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "parent_dashboard",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:57:55.824Z"
+    },
+    {
+      "id": "log_1795114675886_hq4o",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "parent_dashboard",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:57:55.886Z"
+    },
+    {
+      "id": "log_1795114686632_4909",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "timetable",
+      "entityId": "scoped",
+      "details": {
+        "childId": null
+      },
+      "at": "2026-11-19T18:58:06.632Z"
+    },
+    {
+      "id": "log_1795114694581_hwgs",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "timetable",
+      "entityId": "scoped",
+      "details": {
+        "childId": null
+      },
+      "at": "2026-11-19T18:58:14.581Z"
+    },
+    {
+      "id": "log_1795114697627_jpvo",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "timetable",
+      "entityId": "scoped",
+      "details": {
+        "childId": null
+      },
+      "at": "2026-11-19T18:58:17.627Z"
+    },
+    {
+      "id": "log_1795114702287_8csj",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "message_thread",
+      "entityId": "s_sara",
+      "details": {
+        "by": "parent"
+      },
+      "at": "2026-11-19T18:58:22.287Z"
+    },
+    {
+      "id": "log_1795114706385_6m9v",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "parent_request",
+      "entityId": "all",
+      "details": {},
+      "at": "2026-11-19T18:58:26.385Z"
+    },
+    {
+      "id": "log_1795114706404_7ujr",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "parent_privacy",
+      "entityId": "u_p1",
+      "details": {},
+      "at": "2026-11-19T18:58:26.404Z"
+    },
+    {
+      "id": "log_1795114740948_e6aq",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "weekly_summary",
+      "entityId": "s_sara",
+      "details": {},
+      "at": "2026-11-19T18:59:00.948Z"
+    },
+    {
+      "id": "log_1795114806980_ysil",
+      "actorId": "u_p1",
+      "role": "parent",
+      "action": "read",
+      "entityType": "child_report",
+      "entityId": "s_sara",
+      "details": {
+        "by": "parent"
+      },
+      "at": "2026-11-19T19:00:06.980Z"
+    },
+    {
       "id": "log_1795114808261_m9na",
       "actorId": "u_p1",
       "role": "parent",
@@ -13932,348 +14271,6 @@
         "classId": null
       },
       "at": "2026-11-20T11:43:12.276Z"
-    },
-    {
-      "id": "log_1795904100001_ndii",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "login",
-      "entityType": "session",
-      "entityId": "u_dir",
-      "details": {
-        "portal": "admin_portal",
-        "hardened": true
-      },
-      "at": "2026-11-28T22:15:00.001Z"
-    },
-    {
-      "id": "log_1795904100135_iot9",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "login",
-      "entityType": "session",
-      "entityId": "u_t1",
-      "details": {
-        "portal": "private",
-        "hardened": true
-      },
-      "at": "2026-11-28T22:15:00.135Z"
-    },
-    {
-      "id": "log_1795904100271_3lga",
-      "actorId": "u_p1",
-      "role": "parent",
-      "action": "login",
-      "entityType": "session",
-      "entityId": "u_p1",
-      "details": {
-        "portal": "private",
-        "hardened": true
-      },
-      "at": "2026-11-28T22:15:00.271Z"
-    },
-    {
-      "id": "log_1795904100406_e05t",
-      "actorId": "u_s1",
-      "role": "student",
-      "action": "login",
-      "entityType": "session",
-      "entityId": "u_s1",
-      "details": {
-        "portal": "private",
-        "hardened": true
-      },
-      "at": "2026-11-28T22:15:00.406Z"
-    },
-    {
-      "id": "log_1795904100464_9v1x",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "overview",
-      "entityId": "global",
-      "details": {},
-      "at": "2026-11-28T22:15:00.464Z"
-    },
-    {
-      "id": "log_1795904100529_14fb",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "performance",
-      "entityId": "global",
-      "details": {},
-      "at": "2026-11-28T22:15:00.529Z"
-    },
-    {
-      "id": "log_1795904100594_jqta",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "learning_analytics",
-      "entityId": "global",
-      "details": {},
-      "at": "2026-11-28T22:15:00.594Z"
-    },
-    {
-      "id": "log_1795904100672_7m89",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "smart_assistant",
-      "entityId": "global",
-      "details": {
-        "sections": [
-          "agents",
-          "evidence",
-          "cases",
-          "feedback_cards",
-          "library",
-          "drafts"
-        ]
-      },
-      "at": "2026-11-28T22:15:00.672Z"
-    },
-    {
-      "id": "log_1795904100738_e14m",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "impact",
-      "entityId": "global",
-      "details": {
-        "due": 0
-      },
-      "at": "2026-11-28T22:15:00.738Z"
-    },
-    {
-      "id": "log_1795904100813_4a4u",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "alerts",
-      "entityId": "global",
-      "details": {
-        "count": 20
-      },
-      "at": "2026-11-28T22:15:00.813Z"
-    },
-    {
-      "id": "log_1795904100893_nokb",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "feedback_cards",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:00.893Z"
-    },
-    {
-      "id": "log_1795904100955_b21k",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "cases",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:00.955Z"
-    },
-    {
-      "id": "log_1795904101010_p5en",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "library",
-      "entityId": "global",
-      "details": {},
-      "at": "2026-11-28T22:15:01.010Z"
-    },
-    {
-      "id": "log_1795904101064_lcnq",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "system_stats",
-      "entityId": "global",
-      "details": {},
-      "at": "2026-11-28T22:15:01.064Z"
-    },
-    {
-      "id": "log_1795904101125_76pm",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "impact_report",
-      "entityId": "global",
-      "details": {
-        "period": "الفصل 1 — 2025-2026"
-      },
-      "at": "2026-11-28T22:15:01.125Z"
-    },
-    {
-      "id": "log_1795904101187_r6cw",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "anonymized_analytics",
-      "entityId": "global",
-      "details": {
-        "level": "all"
-      },
-      "at": "2026-11-28T22:15:01.187Z"
-    },
-    {
-      "id": "log_1795904101270_2hg6",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "export",
-      "entityType": "integration",
-      "entityId": "massar",
-      "details": {
-        "records": 28
-      },
-      "at": "2026-11-28T22:15:01.270Z"
-    },
-    {
-      "id": "log_1795904101356_ho4x",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "assessments",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:01.356Z"
-    },
-    {
-      "id": "log_1795904101421_86p5",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "read",
-      "entityType": "communications",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:01.421Z"
-    },
-    {
-      "id": "log_1795904101512_wf9q",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "student_report",
-      "entityId": "s_sara",
-      "details": {
-        "by": "teacher"
-      },
-      "at": "2026-11-28T22:15:01.512Z"
-    },
-    {
-      "id": "log_1795904101579_9ux9",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "student_insights",
-      "entityId": "s_sara",
-      "details": {
-        "by": "teacher",
-        "includeEvidence": true
-      },
-      "at": "2026-11-28T22:15:01.579Z"
-    },
-    {
-      "id": "log_1795904101637_v0l9",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "drafts",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:01.637Z"
-    },
-    {
-      "id": "log_1795904101693_vlte",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "feedback_cards",
-      "entityId": "scoped",
-      "details": {},
-      "at": "2026-11-28T22:15:01.693Z"
-    },
-    {
-      "id": "log_1795904101749_8adp",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "cases",
-      "entityId": "scoped",
-      "details": {},
-      "at": "2026-11-28T22:15:01.749Z"
-    },
-    {
-      "id": "log_1795904101926_9yvt",
-      "actorId": "u_t1",
-      "role": "teacher",
-      "action": "read",
-      "entityType": "impact_report",
-      "entityId": "scoped",
-      "details": {},
-      "at": "2026-11-28T22:15:01.926Z"
-    },
-    {
-      "id": "log_1795904102019_p9dm",
-      "actorId": "u_p1",
-      "role": "parent",
-      "action": "read",
-      "entityType": "child_report",
-      "entityId": "s_sara",
-      "details": {
-        "by": "parent"
-      },
-      "at": "2026-11-28T22:15:02.019Z"
-    },
-    {
-      "id": "log_1795904102087_s7uk",
-      "actorId": "u_p1",
-      "role": "parent",
-      "action": "read",
-      "entityType": "child_insights",
-      "entityId": "s_sara",
-      "details": {
-        "by": "parent"
-      },
-      "at": "2026-11-28T22:15:02.087Z"
-    },
-    {
-      "id": "log_1795904102146_wojv",
-      "actorId": "u_p1",
-      "role": "parent",
-      "action": "read",
-      "entityType": "parent_dashboard",
-      "entityId": "all",
-      "details": {},
-      "at": "2026-11-28T22:15:02.146Z"
-    },
-    {
-      "id": "log_1795904102227_g9py",
-      "actorId": "u_s1",
-      "role": "student",
-      "action": "read",
-      "entityType": "student_insights",
-      "entityId": "s_sara",
-      "details": {
-        "by": "student"
-      },
-      "at": "2026-11-28T22:15:02.227Z"
-    },
-    {
-      "id": "log_1795904102361_1jjw",
-      "actorId": "u_dir",
-      "role": "director",
-      "action": "refresh",
-      "entityType": "session",
-      "entityId": "sess_1795904099999_g1ag",
-      "details": {},
-      "at": "2026-11-28T22:15:02.361Z"
     }
   ],
   "assessments": [
@@ -16277,35 +16274,6 @@
       "refresh": "0b9f0eb253e1c6c306ff1d4f54800469ef746dcc2b228550",
       "exp": 1796384586,
       "createdAt": "2026-11-20T11:43:06.716Z"
-    },
-    {
-      "id": "sess_1795904099999_g1ag",
-      "userId": "u_dir",
-      "refresh": "0bcf92c756f377241240354996de51c9b29890fcb86cb5e3",
-      "exp": 1797113702,
-      "createdAt": "2026-11-28T22:14:59.999Z",
-      "rotatedAt": "2026-11-28T22:15:02.361Z"
-    },
-    {
-      "id": "sess_1795904100135_ux7x",
-      "userId": "u_t1",
-      "refresh": "efd4033ace09d518492792edaee79d4f3024d3184471e091",
-      "exp": 1797113700,
-      "createdAt": "2026-11-28T22:15:00.135Z"
-    },
-    {
-      "id": "sess_1795904100271_n3ag",
-      "userId": "u_p1",
-      "refresh": "f4de32f45824efdcab6561d2b5d1b48f2c5ab864672582c1",
-      "exp": 1797113700,
-      "createdAt": "2026-11-28T22:15:00.271Z"
-    },
-    {
-      "id": "sess_1795904100406_slvc",
-      "userId": "u_s1",
-      "refresh": "4865d1b5fb5dad318b4f0758d0236b9d273f9eac8b46fe65",
-      "exp": 1797113700,
-      "createdAt": "2026-11-28T22:15:00.406Z"
     }
   ],
   "impactLog": [
